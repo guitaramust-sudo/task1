@@ -1,0 +1,13 @@
+
+echo "Начинаем базовое тестирование..."
+pwd
+ls
+ls -l
+ls -a
+cd home/user
+pwd
+ls
+cd Documents
+ls -l
+pwd
+echo "Базовое тестирование завершено"

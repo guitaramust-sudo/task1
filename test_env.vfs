@@ -1,0 +1,13 @@
+
+echo "Тестирование переменных окружения..."
+env
+export TEST_VAR=hello_world
+export CUSTOM_PATH=/custom/bin
+env | grep TEST
+env | grep CUSTOM
+echo $TEST_VAR
+echo "Переменная HOME: $HOME"
+echo "Текущий путь: $PWD"
+unset TEST_VAR
+env | grep TEST
+echo "Тестирование переменных завершено"

@@ -1,0 +1,17 @@
+{
+  "name": "/",
+  "type": "directory",
+  "content": {
+    "home": {
+      "name": "home",
+      "type": "directory",
+      "content": {
+        "user": {
+          "name": "user",
+          "type": "directory",
+          "content": {
+            "file1.txt": {
+              "name": "file1.txt",
+              "type": "file",
+              "content": "Содержимое file1.txt",
+              "parent": 
